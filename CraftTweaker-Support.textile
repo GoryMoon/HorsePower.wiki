@@ -12,6 +12,12 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 		@param time (Integer) - The time for the grinding
  	</samp>
 </details>
+<details>
+	<summary><code>mods.horsepower.Grindstone.remove(<output>);</code></summary>
+	<samp>
+		@param output (ItemStack) - Output of recipe being removed.  Will remove all recipes with this output.
+ 	</samp>
+</details>
 
 ---
 
@@ -23,5 +29,11 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 		@param input (ItemStack) - Item used in the recipe
 		@param output (ItemStack) - Item returned.
 		@param time (Integer) - The time for the grinding
+ 	</samp>
+</details>
+<details>
+	<summary><code>mods.horsepower.ChoppingBlock.remove(<output>);</code></summary>
+	<samp>
+		@param output (ItemStack) - Output of recipe being removed.  Will remove all recipes with this output.
  	</samp>
 </details>
