@@ -1,3 +1,3 @@
 Welcome to the HorsePower wiki!
 
-* [[CraftTweaker-Support|CraftTwealer Support]]
+* [[CraftTweaker-Support|CraftTweaker Support]]
