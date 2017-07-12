@@ -2,7 +2,6 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 
 ---
 
-1.11.2
 
 *Grindstone*
 
@@ -14,47 +13,6 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 		time (Integer) - The time for the grinding
 		secondary (ItemStack) - (Optional) The secondary output
 		chance(Integer) - (Optional) The chance of the secondary output
- 	</samp>
-</details>
-<details>
-	<summary><code>mods.horsepower.Grindstone.remove(<output>);</code></summary>
-	<samp>
-		output (ItemStack) - Output of recipe being removed.  Will remove all recipes with this output.
- 	</samp>
-</details>
-
----
-
-*Chopping Block*
-
-<details>
-	<summary><code>mods.horsepower.ChoppingBlock.add(<input>, <output>, <time>);</code></summary>
-	<samp>
-		input (ItemStack) - Item used in the recipe
-		output (ItemStack) - Item returned.
-		time (Integer) - The time for the grinding
- 	</samp>
-</details>
-<details>
-	<summary><code>mods.horsepower.ChoppingBlock.remove(<output>);</code></summary>
-	<samp>
-		output (ItemStack) - Output of recipe being removed.  Will remove all recipes with this output.
- 	</samp>
-</details>
-
----
-
-
-1.12
-
-*Grindstone*
-
-<details>
-	<summary><code>mods.horsepower.Grindstone.add(<input>, <output>, <time>);</code></summary>
-	<samp>
-		input (ItemStack) - Item used in the recipe
-		output (ItemStack) - Item returned.
-		time (Integer) - The time for the grinding
  	</samp>
 </details>
 <details>
