@@ -6,11 +6,12 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 *Grindstone*
 
 <details>
-	<summary><code>mods.horsepower.Grindstone.add(<input>, <output>, <time>, [<secondary>, <chance>]);</code></summary>
+	<summary><code>mods.horsepower.Grindstone.add(<input>, <output>, <time>, <hand>, <secondary>, <chance>);</code></summary>
 	<samp>
 		input (ItemStack) - Item used in the recipe
 		output (ItemStack) - Item returned.
 		time (Integer) - The time for the grinding
+                hand (Boolean) - (Optional) If the recipe is for the hand grindstone or not, if false and separate recipes isn't used they are for both
 		secondary (ItemStack) - (Optional) The secondary output
 		chance(Integer) - (Optional) The chance of the secondary output
  	</samp>
@@ -27,11 +28,12 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 *Chopping Block*
 
 <details>
-	<summary><code>mods.horsepower.ChoppingBlock.add(<input>, <output>, <time>);</code></summary>
+	<summary><code>mods.horsepower.ChoppingBlock.add(<input>, <output>, <time>, <manual>);</code></summary>
 	<samp>
 		input (ItemStack) - Item used in the recipe
 		output (ItemStack) - Item returned.
 		time (Integer) - The time for the grinding
+                manual (Boolean) - (Optional) If the recipe is for the manual chopping block or not, if false and separate recipes isn't used they are for both
  	</samp>
 </details>
 <details>
