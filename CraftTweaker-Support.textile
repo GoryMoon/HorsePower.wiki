@@ -74,7 +74,7 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
  	</samp>
 </details>
 <details>
-	<summary><code>mmods.horsepower.Recipes.addShaped("name", <ore>, <output>, [<ingredients>);</code></summary>
+	<summary><code>mods.horsepower.Recipes.addShaped("name", <ore>, <output>, [<ingredients>);</code></summary>
 	<samp>
 		name (String) - The name of the recipe
                 ore (OreDict) - The OreDict to use as the type for the block and in the recipe
