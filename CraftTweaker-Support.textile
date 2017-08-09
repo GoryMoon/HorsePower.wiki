@@ -66,7 +66,7 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 *Dynamic chopping block recipes*
 
 <details>
-	<summary><code>mods.horsepower.Recipes.addShaped(<type>, <output>, [[<ingredients>]]);</code></summary>
+	<summary><code>mods.horsepower.Recipes.addShaped(<type>, <output>, [<ingredients>]);</code></summary>
 	<samp>
                 type (Ingredient) - The Ingredient to use as the type for the block and in the recipe, either item or ore dict
 		output (ItemStack) - Item returned, must be either the horse chopping block or the manual chopping block
@@ -74,7 +74,7 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
  	</samp>
 </details>
 <details>
-	<summary><code>mods.horsepower.Recipes.addShaped("name", <type>, <output>, [[<ingredients>]]);</code></summary>
+	<summary><code>mods.horsepower.Recipes.addShaped("name", <type>, <output>, [<ingredients>]);</code></summary>
 	<samp>
 		name (String) - The name of the recipe
                 type (Ingredient) - The Ingredient to use as the type for the block and in the recipe, either item or ore dict
