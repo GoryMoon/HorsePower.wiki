@@ -65,6 +65,8 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 
 *Dynamic chopping block recipes*
 
+One of the items in the ingredients must be the type item.
+
 <details>
 	<summary><code>mods.horsepower.Recipes.addShaped(<type>, <output>, [<ingredients>]);</code></summary>
 	<samp>
