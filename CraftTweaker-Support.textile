@@ -2,8 +2,11 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 
 ---
 
-
 *Grindstone*
+
+Note:
+
+bq. For the separate recipes to work you still need to change the config <code>B:"Separate Grinding Recipes"=true</code>
 
 <details>
 	<summary><code>mods.horsepower.Grindstone.add(<input>, <output>, <time>, <hand>, <secondary>, <chance>);</code></summary>
@@ -27,12 +30,18 @@ HorsePower natively supports CraftTweaker. Click to expand the documentation for
 
 *Chopping Block*
 
+Note:
+
+bq. For the separate recipes to work you still need to change the config <code>B:"Separate Chopping Recipes"=true</code>
+You also need to remember that when not separated the manual chopping block uses <code>I:"Chopping Multiplier"=4</code> and when separated they use the provided value
+When adding for the horse powered one, you need to consider the <code>I:"Windup time for chop"=8</code> config option, the provided "time" is the amount of chops, the config say how many locations around the chopping block the horse needs to go for one chop
+
 <details>
 	<summary><code>mods.horsepower.ChoppingBlock.add(<input>, <output>, <time>, <manual>);</code></summary>
 	<samp>
 		input (ItemStack) - Item used in the recipe, accepts ore items
 		output (ItemStack) - Item returned, doesn't accepts ore items
-		time (Integer) - The time for the grinding
+		time (Integer) - The amount of "points" needed to chop
                 manual (Boolean) - (Optional) If the recipe is for the manual chopping block or not, if false and separate recipes isn't used they are for both
  	</samp>
 </details>
