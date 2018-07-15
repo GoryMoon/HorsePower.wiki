@@ -64,6 +64,13 @@ When adding for the horse powered one, you need to consider the <code>I:"Windup 
  	</samp>
 </details>
 <details>
+	<summary><code>mods.horsepower.Press.add(<input>, <fluidOutput>);</code></summary>
+	<samp>
+		input (ItemStack) - Item used in the recipe, accepts ore items
+		output (FluidStack) - Fluid returned
+ 	</samp>
+</details>
+<details>
 	<summary><code>mods.horsepower.Press.remove(<output>);</code></summary>
 	<samp>
 		output (ItemStack) - Output of recipe being removed.  Will remove all recipes with this output.
